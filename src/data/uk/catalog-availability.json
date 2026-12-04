@@ -17,9 +17,9 @@
       "available": true,
       "reason_codes": [],
       "products": 2295,
-      "last_successful_at": "2026-12-04T00:14:26.029235+00:00",
-      "available_until": "2026-12-11T00:14:26.029235+00:00",
-      "catalog_sha256": "76e6a1ba10dc8758176805e854c31a28d344352f41e09e508600c4daca226c2a"
+      "last_successful_at": "2026-12-04T13:34:06.150107+00:00",
+      "available_until": "2026-12-11T13:34:06.150107+00:00",
+      "catalog_sha256": "434d8b919a486d77c0a126935bdf562d1bb2d614fe9aa6f644fb9036b92daf31"
     },
     {
       "country": "uk",
@@ -38,20 +38,20 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1427,
-      "last_successful_at": "2026-12-04T00:17:18.175279+00:00",
-      "available_until": "2026-12-06T00:17:18.175279+00:00",
-      "catalog_sha256": "da7640392147d3fa1b45cc27732ca167433dae0d34b880db5dc5c528094ae8ec"
+      "products": 1431,
+      "last_successful_at": "2026-12-04T13:38:08.145796+00:00",
+      "available_until": "2026-12-06T13:38:08.145796+00:00",
+      "catalog_sha256": "e419648bd235ec9c88b4a23a2c57f834c66cf663e72f8550f79f2a6bb0d5f0d3"
     },
     {
       "country": "uk",
       "store": "aldi-uk",
       "available": true,
       "reason_codes": [],
-      "products": 1472,
-      "last_successful_at": "2026-12-04T00:18:31.544508+00:00",
-      "available_until": "2026-12-06T00:18:31.544508+00:00",
-      "catalog_sha256": "c0cd520bbf042f1962d8c2462dfba6825eea246011cd63baac303251f9d278f8"
+      "products": 1441,
+      "last_successful_at": "2026-12-04T13:40:15.635065+00:00",
+      "available_until": "2026-12-06T13:40:15.635065+00:00",
+      "catalog_sha256": "3c1efc002bc435c8cad9740bfa8236c57d77113f0fb469339a00865e7856c097"
     },
     {
       "country": "uk",
@@ -59,9 +59,9 @@
       "available": true,
       "reason_codes": [],
       "products": 191,
-      "last_successful_at": "2026-12-04T00:19:42.661057+00:00",
-      "available_until": "2026-12-06T00:19:42.661057+00:00",
-      "catalog_sha256": "ade4fec3d7bcede7730ed16b9cda9d55a427af705bb36ef4c9ba628be8a5dc86"
+      "last_successful_at": "2026-12-04T13:40:52.304496+00:00",
+      "available_until": "2026-12-06T13:40:52.304496+00:00",
+      "catalog_sha256": "53600fd2e13bb364bed89a02b542fa89ef48e5ec38809249a6a98d0df8c52d70"
     }
   ]
 }
