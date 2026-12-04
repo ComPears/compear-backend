@@ -6,20 +6,20 @@
       "store": "tesco",
       "available": true,
       "reason_codes": [],
-      "products": 2066,
-      "last_successful_at": "2026-11-27T07:10:01.232470+00:00",
-      "available_until": "2026-12-04T07:10:01.232470+00:00",
-      "catalog_sha256": "12270e5d80a8173a20b5fee68c590efe85a1cec16d82b6c324cc723d7ff4d2d5"
+      "products": 2033,
+      "last_successful_at": "2026-12-04T00:13:56.333843+00:00",
+      "available_until": "2026-12-11T00:13:56.333843+00:00",
+      "catalog_sha256": "2ecf0bf3c4a7bcef93341181689177a2cff6907e6b7bacdf518cd2e2b7b03004"
     },
     {
       "country": "uk",
       "store": "sainsburys",
       "available": true,
       "reason_codes": [],
-      "products": 2303,
-      "last_successful_at": "2026-12-02T20:39:22.287699+00:00",
-      "available_until": "2026-12-09T20:39:22.287699+00:00",
-      "catalog_sha256": "ad2cd5703990ca3944fedbaa4fdd139dbd16cd89b767ee5d195c990887d83d6f"
+      "products": 2295,
+      "last_successful_at": "2026-12-04T00:14:26.029235+00:00",
+      "available_until": "2026-12-11T00:14:26.029235+00:00",
+      "catalog_sha256": "76e6a1ba10dc8758176805e854c31a28d344352f41e09e508600c4daca226c2a"
     },
     {
       "country": "uk",
@@ -38,30 +38,30 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1431,
-      "last_successful_at": "2026-12-02T20:43:30.838186+00:00",
-      "available_until": "2026-12-04T20:43:30.838186+00:00",
-      "catalog_sha256": "2c85681590060a862346fb6febbec87ac2fe5082d016e7d6a55483e516c69664"
+      "products": 1427,
+      "last_successful_at": "2026-12-04T00:17:18.175279+00:00",
+      "available_until": "2026-12-06T00:17:18.175279+00:00",
+      "catalog_sha256": "da7640392147d3fa1b45cc27732ca167433dae0d34b880db5dc5c528094ae8ec"
     },
     {
       "country": "uk",
       "store": "aldi-uk",
       "available": true,
       "reason_codes": [],
-      "products": 1471,
-      "last_successful_at": "2026-12-02T20:45:28.818430+00:00",
-      "available_until": "2026-12-04T20:45:28.818430+00:00",
-      "catalog_sha256": "6346c774ecbf34220c388883f818a749a1c07f4a4a389ed6081f2070d0d77377"
+      "products": 1472,
+      "last_successful_at": "2026-12-04T00:18:31.544508+00:00",
+      "available_until": "2026-12-06T00:18:31.544508+00:00",
+      "catalog_sha256": "c0cd520bbf042f1962d8c2462dfba6825eea246011cd63baac303251f9d278f8"
     },
     {
       "country": "uk",
       "store": "lidl-uk",
       "available": true,
       "reason_codes": [],
-      "products": 217,
-      "last_successful_at": "2026-12-02T20:46:59.224910+00:00",
-      "available_until": "2026-12-04T20:46:59.224910+00:00",
-      "catalog_sha256": "bd4bcd2cccf5e74ad73d71f5efa88c52f340ba65a70c5e6896d5b29a55a092b9"
+      "products": 191,
+      "last_successful_at": "2026-12-04T00:19:42.661057+00:00",
+      "available_until": "2026-12-06T00:19:42.661057+00:00",
+      "catalog_sha256": "ade4fec3d7bcede7730ed16b9cda9d55a427af705bb36ef4c9ba628be8a5dc86"
     }
   ]
 }
