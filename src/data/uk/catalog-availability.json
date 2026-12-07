@@ -7,9 +7,9 @@
       "available": true,
       "reason_codes": [],
       "products": 2039,
-      "last_successful_at": "2026-12-06T06:17:20.337646+00:00",
-      "available_until": "2026-12-13T06:17:20.337646+00:00",
-      "catalog_sha256": "51c2b5d7aa758ceb574e4c30a590930e65422f41341d9413e8c50c4c82773c9f"
+      "last_successful_at": "2026-12-07T06:47:47.878592+00:00",
+      "available_until": "2026-12-14T06:47:47.878592+00:00",
+      "catalog_sha256": "85a523eb3204ae8093470e2baf2131d75d5f4498eb47ed5e03db9aac51bce26a"
     },
     {
       "country": "uk",
@@ -17,9 +17,9 @@
       "available": true,
       "reason_codes": [],
       "products": 2292,
-      "last_successful_at": "2026-12-06T06:17:30.230247+00:00",
-      "available_until": "2026-12-13T06:17:30.230247+00:00",
-      "catalog_sha256": "cb394eaca1e0184c59b5da667b4a10395bd11f049773e683e47e1f496234d632"
+      "last_successful_at": "2026-12-07T06:47:40.746330+00:00",
+      "available_until": "2026-12-14T06:47:40.746330+00:00",
+      "catalog_sha256": "38f5569f637db2c37c2ea59817706d1020cf0f6d78ebb9ac30367a3620832f54"
     },
     {
       "country": "uk",
@@ -38,10 +38,10 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1403,
-      "last_successful_at": "2026-12-06T06:20:29.727037+00:00",
-      "available_until": "2026-12-08T06:20:29.727037+00:00",
-      "catalog_sha256": "ee5ce622ccd051f4a5a06e52e3081b877bad62506f3b600b7461927dc2740a36"
+      "products": 1408,
+      "last_successful_at": "2026-12-07T06:51:26.100050+00:00",
+      "available_until": "2026-12-09T06:51:26.100050+00:00",
+      "catalog_sha256": "a12209c601879107d88d1e2f4897544446c4550ca7688481715a0d6162450c50"
     },
     {
       "country": "uk",
@@ -58,10 +58,10 @@
       "store": "lidl-uk",
       "available": true,
       "reason_codes": [],
-      "products": 191,
-      "last_successful_at": "2026-12-06T06:23:25.270809+00:00",
-      "available_until": "2026-12-08T06:23:25.270809+00:00",
-      "catalog_sha256": "a66ead107d7788cb191027af3aa956cbde4dbf920d7bab69b7b068e30715e8bb"
+      "products": 194,
+      "last_successful_at": "2026-12-07T06:53:18.564017+00:00",
+      "available_until": "2026-12-09T06:53:18.564017+00:00",
+      "catalog_sha256": "8993e585faf1f3f5b3382dc07dae69896a99246db3c8652dc204e05688ee91bb"
     }
   ]
 }

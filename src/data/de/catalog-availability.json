@@ -31,20 +31,20 @@
       "store": "lidl-de",
       "available": true,
       "reason_codes": [],
-      "products": 401,
-      "last_successful_at": "2026-12-06T06:31:23.721162+00:00",
-      "available_until": "2026-12-08T06:31:23.721162+00:00",
-      "catalog_sha256": "15e9e46a8ecdc499bb0767681d513a2fa80e0804e321ca5f05cfb1e8b52b846b"
+      "products": 407,
+      "last_successful_at": "2026-12-07T06:59:09.619404+00:00",
+      "available_until": "2026-12-09T06:59:09.619404+00:00",
+      "catalog_sha256": "3aebfc0194190b0e55ad68454d752dde4fb30c7a74bcc631ccd5ea95058d3e8a"
     },
     {
       "country": "de",
       "store": "aldi-sud",
       "available": true,
       "reason_codes": [],
-      "products": 1273,
-      "last_successful_at": "2026-12-06T06:31:27.422540+00:00",
-      "available_until": "2026-12-08T06:31:27.422540+00:00",
-      "catalog_sha256": "8355f34a462eeed3e809cdcf06bd8a31364af53044a3c93d719ab5fbf65357ae"
+      "products": 1272,
+      "last_successful_at": "2026-12-07T07:01:32.796495+00:00",
+      "available_until": "2026-12-09T07:01:32.796495+00:00",
+      "catalog_sha256": "4ea08e981a903f8528b3f6ed323f66159d98dac1d3b87b29710dfd8c2dca885a"
     },
     {
       "country": "de",
