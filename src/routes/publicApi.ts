@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { publicApiAuth } from '../middleware/publicApiAuth';
 import { listProducts, getProduct } from '../controllers/productsController';
 import { listStores } from '../controllers/storesController';
