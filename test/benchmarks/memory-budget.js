@@ -38,6 +38,16 @@ async function main() {
     const consume = async (route, headers) => {
       const result = await fetch(base + route, { headers, signal: AbortSignal.timeout(20_000) });
       assert.equal(result.status, 200, route);
+      // Exercise the real app's middleware after Helmet major upgrades. A
+      // successful JSON response must not silently lose its browser protections.
+      assert.equal(result.headers.get('X-Content-Type-Options'), 'nosniff', route);
+      assert.equal(result.headers.get('X-Frame-Options'), 'SAMEORIGIN', route);
+      assert.equal(result.headers.get('Referrer-Policy'), 'no-referrer', route);
+      assert.equal(result.headers.get('Cross-Origin-Resource-Policy'), 'same-origin', route);
+      assert.equal(result.headers.get('Strict-Transport-Security'), 'max-age=31536000; includeSubDomains', route);
+      const csp = result.headers.get('Content-Security-Policy') || '';
+      assert.match(csp, /(?:^|;)default-src 'self'(?:;|$)/, route);
+      assert.match(csp, /(?:^|;)object-src 'none'(?:;|$)/, route);
       const body = await result.json();
       return { result, body };
     };

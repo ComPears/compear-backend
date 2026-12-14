@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { countryFromQuery } from '../config/countries';
 import { getProductById } from '../services/dataService';
 import { getInsightsStore, insightsEnabled, PriceAlert } from '../services/insightsStore';
