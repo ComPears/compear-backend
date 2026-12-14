@@ -19,7 +19,7 @@
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.5",
     "heic-convert": "^2.1.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "multer": "^2.5.0",
     "openai": "^7.69.0",
     "pg": "^8.23.1",
