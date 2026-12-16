@@ -12,7 +12,10 @@ test('deployment runtimes include the October 2026 Node security release', () =>
   const docker = readFileSync('Dockerfile', 'utf8');
   assert.equal((docker.match(/FROM node:22\.23\.4-alpine/g) || []).length, 2);
   assert.match(readFileSync('render.yaml', 'utf8'), /key: NODE_VERSION\s+value: "22\.23\.4"/);
-  for (const name of ['ci.yml', 'seed-backend.yml']) {
-    assert.match(readFileSync(`.github/workflows/${name}`, 'utf8'), /node-version-file: .nvmrc/);
-  }
+  const ci = readFileSync('.github/workflows/ci.yml', 'utf8');
+  assert.match(ci, /ComPears\/automation\/\.github\/workflows\/node-ci\.yml@[a-f0-9]{40}/);
+  assert.match(ci, /project: backend/);
+  assert.match(ci, /needs: shared_ci/);
+  assert.match(ci, /run: test "\$RESULT" = success/);
+  assert.match(readFileSync('.github/workflows/seed-backend.yml', 'utf8'), /node-version-file: .nvmrc/);
 });

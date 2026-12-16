@@ -8,7 +8,6 @@ on:
       - 'src/data/**'
       - '**.md'
   pull_request:
-    branches: [main]
     paths-ignore:
       - 'src/data/**'
       - '**.md'
@@ -21,47 +20,20 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  shared_ci:
+    name: Backend shared CI
+    uses: ComPears/automation/.github/workflows/node-ci.yml@e27b57eb4038516d2c8d2569e246f1252d2752b7 # v1.0.0
+    with:
+      project: backend
+
   validate:
     name: Test and build
+    needs: shared_ci
+    if: always()
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    services:
-      postgres:
-        image: postgres:17-alpine
-        env:
-          POSTGRES_DB: compears_test
-          POSTGRES_PASSWORD: ci-fixture-only
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 5s
-          --health-timeout 5s
-          --health-retries 10
-
+    timeout-minutes: 5
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
-      - name: Set up Node.js
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Install locked dependencies
-        run: npm ci
-
-      - name: Run tests
+      - name: Require successful shared checks
         env:
-          INSIGHTS_TEST_DATABASE_URL: postgresql://postgres:ci-fixture-only@127.0.0.1:5432/compears_test
-        run: npm test
-
-      - name: Audit locked dependencies
-        run: npm audit
-
-      - name: Build backend
-        run: npm run build
-
-      - name: Enforce Render memory budget with real catalogs and concurrent requests
-        run: npm run test:memory
+          RESULT: ${{ needs.shared_ci.result }}
+        run: test "$RESULT" = success
