@@ -31,10 +31,10 @@
       "store": "lidl-de",
       "available": true,
       "reason_codes": [],
-      "products": 389,
-      "last_successful_at": "2026-12-18T04:38:46.895100+00:00",
-      "available_until": "2026-12-20T04:38:46.895100+00:00",
-      "catalog_sha256": "4ecffc0a959a6b69238690c6bfdd68f650a5a1c31f6bc13ebde02e3ce591eba1"
+      "products": 385,
+      "last_successful_at": "2026-12-19T04:32:09.523486+00:00",
+      "available_until": "2026-12-21T04:32:09.523486+00:00",
+      "catalog_sha256": "9f26c34f94f74f59fb66bb301d33f7d51d5b621db4703c93b14616f26555f716"
     },
     {
       "country": "de",
