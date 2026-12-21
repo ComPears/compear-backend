@@ -19,7 +19,7 @@ it('expiry removes retained offers from cached search, barcode, detail, SEO and 
     getStoreSlugsForCountry('uk').map((store) => ({
       country: 'uk', store, available: store === 'tesco', available_until: expiry,
       last_successful_at: new Date(now).toISOString(), products: store === 'tesco' ? 1 : 0,
-      catalog_sha256: 'a'.repeat(64), reason_codes: [],
+      catalog_sha256: 'a'.repeat(64), reason_codes: store === 'asda' ? ['retailer_retired'] : [],
     })));
   const originalRead = fs.readFileSync;
   const filename = getDataFileName('tesco');
@@ -49,4 +49,5 @@ it('expiry removes retained offers from cached search, barcode, detail, SEO and 
   assert.equal(tesco.availability, 'unavailable');
   assert.equal(tesco.productCount, 0);
   assert.equal(tesco.unavailableReason, 'data_expired');
+  assert.equal(stores.body.find((store) => store.slug === 'asda').unavailableReason, 'retailer_retired');
 });

@@ -15,27 +15,20 @@ jobs:
   refresh:
     if: vars.ENABLE_PRICE_INSIGHTS == 'true' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 14
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: scripts/production-check.cjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '22.23.4'
+          package-manager-cache: false
       - name: Ask the authenticated production worker to record observations and evaluate opt-in alerts
         env:
           BACKEND_BASE_URL: ${{ vars.BACKEND_BASE_URL || vars.BACKEND_URL || secrets.BACKEND_BASE_URL }}
           SCRAPE_API_KEY: ${{ secrets.SCRAPE_API_KEY }}
-        run: |
-          if [ -z "$BACKEND_BASE_URL" ] || [ -z "$SCRAPE_API_KEY" ]; then
-            echo '::error::Backend URL and ops credential are required for the enabled insights job'
-            exit 1
-          fi
-          features=$(curl --fail --silent --show-error --retry 2 --retry-delay 5 --max-time 90 "${BACKEND_BASE_URL%/}/insights/features")
-          if ! printf '%s' "$features" | jq -e '(.history | type) == "boolean"' >/dev/null; then
-            echo '::error::Invalid insights feature response'
-            exit 1
-          fi
-          if [ "$(printf '%s' "$features" | jq -r '.history')" != 'true' ]; then
-            echo 'Insights disabled or trial expired; skipping the optional refresh.'
-            exit 0
-          fi
-          curl --fail --silent --show-error --max-time 300 \
-            --request POST --header 'Content-Type: application/json' --data '{}' \
-            --header "x-api-key: $SCRAPE_API_KEY" \
-            "${BACKEND_BASE_URL%/}/insights/refresh"
+        run: node scripts/production-check.cjs refresh

@@ -2,7 +2,7 @@ name: Monitor production backend
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -17,51 +17,19 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: scripts/production-check.cjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '22.23.4'
+          package-manager-cache: false
       - name: Check liveness and readiness
         env:
           BACKEND_BASE_URL: ${{ vars.BACKEND_BASE_URL || vars.BACKEND_URL }}
           # Metrics require ADMIN_API_KEY or SCRAPE_API_KEY (x-api-key)
           METRICS_API_KEY: ${{ secrets.ADMIN_API_KEY || secrets.SCRAPE_API_KEY }}
-        run: |
-          if [ -z "$BACKEND_BASE_URL" ]; then
-            echo "::error::Set BACKEND_BASE_URL (or BACKEND_URL) repository variable to enable production monitoring."
-            exit 1
-          fi
-
-          base_url="${BACKEND_BASE_URL%/}"
-          # Render can take longer than 20 seconds to wake a sleeping service. Retry
-          # connection errors and transient 5xx responses without hiding a sustained outage.
-          if ! curl -fsS --retry 4 --retry-all-errors --retry-delay 10 --retry-max-time 180 --connect-timeout 10 --max-time 30 "$base_url/health/live" -o live.json; then
-            echo "::error::Backend liveness failed at $base_url/health/live. Check the Render service and application logs."
-            exit 1
-          fi
-          if ! curl -fsS --retry 3 --retry-all-errors --retry-delay 5 --retry-max-time 90 --connect-timeout 10 --max-time 25 "$base_url/health/ready" -o ready.json; then
-            echo "::error::Backend readiness failed at $base_url/health/ready. Check catalog load/freshness and RSS details in the response or Render logs."
-            curl -sS --max-time 20 "$base_url/health/ready" || true
-            exit 1
-          fi
-          if [ -z "$METRICS_API_KEY" ]; then
-            echo "::warning::ADMIN_API_KEY/SCRAPE_API_KEY secret not set — skipping authenticated /health/metrics."
-            echo '{"skipped":true,"reason":"missing metrics API key"}' > metrics.json
-          else
-            if ! curl -fsS --retry 2 --retry-all-errors --retry-delay 3 --retry-max-time 60 --connect-timeout 10 --max-time 20 -H "x-api-key: $METRICS_API_KEY" "$base_url/health/metrics" -o metrics.json; then
-              echo "::warning::The optional metrics endpoint was unavailable after the backend passed liveness and readiness checks."
-              echo '{"unavailable":true,"reason":"metrics request failed"}' > metrics.json
-            fi
-          fi
-
-          {
-            echo "## Production backend health"
-            echo
-            echo "Readiness:"
-            echo '```json'
-            cat ready.json
-            echo
-            echo '```'
-            echo
-            echo "Runtime metrics (startup, memory, requests, searches):"
-            echo '```json'
-            cat metrics.json
-            echo
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+        run: node scripts/production-check.cjs monitor

@@ -26,6 +26,14 @@ beforeEach(() => {
 });
 
 describe('indexed product search', () => {
+  it('prefers drinkable milk over short confectionery names without losing explicit intent', () => {
+    for (const [query, name] of [['milk','Semi Skimmed Milk'], ['melk','Halfvolle melk'], ['milch','Frische Milch']]) {
+      const products = [product({ productName: query + ' Reindeers', packageSize: '59 g', canonicalName: query + ' reindeers' }),
+        product({ productName: name, packageSize: '1 l', canonicalName: name.toLowerCase() })];
+      assert.equal(searchProducts(query, 1, products)[0].productName, name);
+      assert.equal(searchProducts(query + ' reindeers', 1, products)[0], products[0]);
+    }
+  });
   it('ranks exact phrases first, price-sorts ties, and honors filters', () => {
     const source = [
       product({ id: 'expensive', productName: 'Halfvolle melk', effectivePrice: 2.2 }),
