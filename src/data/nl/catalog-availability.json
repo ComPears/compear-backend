@@ -6,10 +6,10 @@
       "store": "albert-heijn",
       "available": true,
       "reason_codes": [],
-      "products": 31675,
-      "last_successful_at": "2026-12-20T03:50:33.154037+00:00",
-      "available_until": "2026-12-22T03:50:33.154037+00:00",
-      "catalog_sha256": "96f2e7e19c5151c86a24df224acd5bdb448f4147fdda087b5695acda56b65352"
+      "products": 31606,
+      "last_successful_at": "2026-12-21T04:12:36.895698+00:00",
+      "available_until": "2026-12-23T04:12:36.895698+00:00",
+      "catalog_sha256": "15da233d35aedd1693d1f95bb347080cf2b9bf9ab10b5a5e3f1757031edcb671"
     },
     {
       "country": "nl",
@@ -27,19 +27,19 @@
       "available": true,
       "reason_codes": [],
       "products": 1693,
-      "last_successful_at": "2026-12-20T03:50:51.000629+00:00",
-      "available_until": "2026-12-22T03:50:51.000629+00:00",
-      "catalog_sha256": "273f700dbf1153122712a3735370313a064e9ab29ece266daad892774bf12270"
+      "last_successful_at": "2026-12-21T04:13:10.950664+00:00",
+      "available_until": "2026-12-23T04:13:10.950664+00:00",
+      "catalog_sha256": "478dde6199410f08cbe6565acbd5691c500d9ae148f2186090fc62098bf9cc4b"
     },
     {
       "country": "nl",
       "store": "dirk",
       "available": true,
       "reason_codes": [],
-      "products": 6917,
-      "last_successful_at": "2026-12-20T03:51:16.415092+00:00",
-      "available_until": "2026-12-22T03:51:16.415092+00:00",
-      "catalog_sha256": "eee95d78186bb9b3bbcd59f3ddd36ed404c49fa6c1a70cd849af9eb30e8660de"
+      "products": 6915,
+      "last_successful_at": "2026-12-21T04:12:54.234248+00:00",
+      "available_until": "2026-12-23T04:12:54.234248+00:00",
+      "catalog_sha256": "c753e8a6f85c31d8d3e9573d6fe0b6780cada3e278f9a768873ec77209d9c8ab"
     },
     {
       "country": "nl",
@@ -70,10 +70,10 @@
       "store": "plus",
       "available": true,
       "reason_codes": [],
-      "products": 15668,
-      "last_successful_at": "2026-12-20T03:51:01.097393+00:00",
-      "available_until": "2026-12-22T03:51:01.097393+00:00",
-      "catalog_sha256": "2fb28c3f4e799e2c3a8e5a0b2790986aa99081d3556e2f52f8565459d1d68fd3"
+      "products": 15671,
+      "last_successful_at": "2026-12-21T04:13:00.544098+00:00",
+      "available_until": "2026-12-23T04:13:00.544098+00:00",
+      "catalog_sha256": "8ac3511b243cb690476a5959c50fe7c92bf1c3dac12d6da742f191c9430c91e8"
     }
   ]
 }
