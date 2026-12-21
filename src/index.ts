@@ -1,5 +1,5 @@
 import express from 'express';
-import cors from 'cors';
+import { catalogCors } from './middleware/catalogCors';
 import helmet from 'helmet';
 import { requestLimits } from './middleware/requestLimits';
 import { logger } from './utils/logger';
@@ -45,17 +45,7 @@ const allowedOrigins = (
   .filter(Boolean);
 
 app.use(helmet());
-app.use(
-  cors({
-    origin(origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        callback(null, true);
-        return;
-      }
-      callback(new Error('Not allowed by CORS'));
-    },
-  })
-);
+app.use(catalogCors(allowedOrigins));
 app.use(requestLimits());
 app.use(express.json({ limit: '1mb' }));
 
