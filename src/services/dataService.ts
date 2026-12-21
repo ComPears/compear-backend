@@ -264,13 +264,19 @@ function buildCatalog(country: CountryCode): ProductCatalog {
   const all: Product[] = [];
   const availability = loadCountryAvailability(country, getStoreSlugsForCountry(country));
   const active = availability?.filter((entry) => isCatalogAvailable(entry));
-  const expiresAt = active?.length
+  let expiresAt = active?.length
     ? Math.min(...active.map((entry) => Date.parse(entry.available_until!)))
     : Infinity;
 
   for (const slug of getStoreSlugsForCountry(country)) {
     const permitted = !availability || active!.some((entry) => entry.store === slug);
-    const products = permitted ? readStoreProductsFromDisk(slug, country) : [];
+    const products = permitted ? readStoreProductsFromDisk(slug, country).filter((product) => {
+      if (!product.promoValidUntil || product.sourceMethod !== 'penny_jsonld') return true;
+      const end = Date.parse(product.promoValidUntil);
+      if (!Number.isFinite(end) || end <= Date.now()) return false;
+      expiresAt = Math.min(expiresAt, end);
+      return true;
+    }) : [];
     byStore.set(slug, products);
     for (const product of products) {
       all.push(product);

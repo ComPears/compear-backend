@@ -21,6 +21,7 @@ import { isCatalogAvailable, parseAvailabilityManifest, saveCountryAvailability,
 interface LegacyProduct {
   labelEvidence?: unknown;
   sourceMethod?: string;
+  priceExpiresAt?: string;
   priceType?: string;
   observedAt?: string;
   scrapedAt?: string;
@@ -269,6 +270,9 @@ export function legacyToScraped(
   });
   if (!sanitized) return null;
 
+  const expiration = legacy.priceExpiresAt ? Date.parse(legacy.priceExpiresAt) : NaN;
+  if ((legacy.sourceMethod === 'penny_jsonld' || legacy.priceExpiresAt) &&
+      (!Number.isFinite(expiration) || expiration <= Date.now())) return null;
   const promo = parsePromoText(legacy.o);
   const observed = legacy.observedAt || legacy.scrapedAt;
   if (!observed || !Number.isFinite(Date.parse(observed))) return null;
@@ -288,7 +292,7 @@ export function legacyToScraped(
     promoType: promo.promoType,
     promoValue: promo.promoValue,
     promoQuantity: promo.promoQuantity,
-    promoValidUntil: null,
+    promoValidUntil: Number.isFinite(expiration) ? new Date(expiration).toISOString() : null,
     store,
     productUrl: resolveProductUrl(legacy),
     scrapedAt,

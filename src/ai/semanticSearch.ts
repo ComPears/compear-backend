@@ -141,10 +141,22 @@ function scoreDocument(document: SearchDocument, queryTokens: string[], fullQuer
   if (productName === fullQuery || canonicalName === fullQuery) return 500;
 
   let score = 0;
+  // Rank staples before products that only mention them. Require positive
+  // evidence (a relevant unit or a staple descriptor), not a particular brand.
+  const genericMilk = /^(milk|melk|milch)$/.test(fullQuery);
+  const liquid = /(?:^|\d|\s)(?:ml|cl|l|litres?|liters?|pints?|pts?)\b/i.test(document.product.packageSize);
+  if (genericMilk && (productTokens.includes(fullQuery) || productName.endsWith(fullQuery))) {
+    if (liquid) score += 135;
+    if (/\b(whole|fresh|skimmed|halfvolle|volle|magere|frische|vollmilch|fettarme|houdbare|uht)\b/.test(productName)) score += 65;
+    if (/evaporated|condensed|powder|poeder|pulver|drink|shake|oat|almond|soy|hafer|haver|mandel|kokos|coconut/.test(productName)) score -= 75;
+  }
+  if (/^(coffee|koffie|kaffee|pasta|rice|rijst|reis|bread|brood|brot)$/.test(fullQuery)
+      && /\b(sauce|saus|saucepan|maker|machine|cups|mugs|biscuits?|koekjes|pudding|drink|cakes?|crackers?|salad|salade|spread|ice|cream)\b/.test(productName)) score -= 120;
+
   // A generic milk search should not put ice lollies, chocolate or shower
   // cream ahead of milk merely because their shorter names start with it.
   const milkAccessory = queryTokens.length === 1 && /^(milk|melk|milch)$/.test(fullQuery) &&
-      /chocolat|chocolad|schokolad|ice cream|ice loll|ijs|eis\b|shower|douche|dusche|soap|seife|biscuit|cookie|sweets|yog[uh]?urt|joghurt/.test(productName);
+      /reindeers?|truffles?|candy|chocolat|chocolad|schokolad|ice cream|ice loll|ijs|eis\b|shower|douche|dusche|soap|seife|biscuit|cookie|sweets|yog[uh]?urt|joghurt/.test(productName);
   if (productName.includes(fullQuery)) score += 120;
   if (canonicalName.includes(fullQuery)) score += 100;
   if (productName.startsWith(fullQuery)) score += 35;

@@ -1,7 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
-import { rateLimit } from 'express-rate-limit';
+import { requestLimits } from './middleware/requestLimits';
 import { logger } from './utils/logger';
 import { productsRouter } from './routes/products';
 import { storesRouter } from './routes/stores';
@@ -56,14 +56,7 @@ app.use(
     },
   })
 );
-app.use(
-  rateLimit({
-    windowMs: 15 * 60 * 1000,
-    max: 300,
-    standardHeaders: true,
-    legacyHeaders: false,
-  })
-);
+app.use(requestLimits());
 app.use(express.json({ limit: '1mb' }));
 
 app.use('/health', healthRouter);

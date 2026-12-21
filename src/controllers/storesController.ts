@@ -17,12 +17,13 @@ export function listStores(req: Request, res: Response): void {
         return latest;
       }, null);
       const state = availability?.find((entry) => entry.store === slug);
-      const available = state ? isCatalogAvailable(state) : products.length > 0;
+      const available = products.length > 0 && (!state || isCatalogAvailable(state));
       return { ...info, productCount: available ? products.length : 0,
         latestPriceAt: latestPriceAt ?? state?.last_successful_at ?? null,
         availability: available ? 'available' : 'unavailable',
         availableUntil: state?.available_until ?? null,
-        unavailableReason: available ? null : state?.available ? 'data_expired' : 'source_unavailable' };
+        unavailableReason: available ? null : state?.reason_codes.includes('retailer_retired')
+          ? 'retailer_retired' : state?.available ? 'data_expired' : 'source_unavailable' };
     });
     res.json(stores);
   } catch (e) {
