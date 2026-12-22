@@ -31,33 +31,30 @@
       "store": "lidl-de",
       "available": true,
       "reason_codes": [],
-      "products": 395,
-      "last_successful_at": "2026-12-21T04:39:18.286543+00:00",
-      "available_until": "2026-12-23T04:39:18.286543+00:00",
-      "catalog_sha256": "80a2035341c88128cf5914aa02a97ece09e0176cc3b8ddd69ad75aa196635766"
+      "products": 398,
+      "last_successful_at": "2026-12-22T06:12:16.991961+00:00",
+      "available_until": "2026-12-24T06:12:16.991961+00:00",
+      "catalog_sha256": "761f38840c69d07cee92830b12467541d36a098f647e7fc016a94e3937feed1c"
     },
     {
       "country": "de",
       "store": "aldi-sud",
       "available": true,
       "reason_codes": [],
-      "products": 1248,
-      "last_successful_at": "2026-12-21T04:40:09.979049+00:00",
-      "available_until": "2026-12-23T04:40:09.979049+00:00",
-      "catalog_sha256": "c1674b053efbb124f1ffd583eb044a6d6286d763102f6a00c6492cf242a062ab"
+      "products": 1263,
+      "last_successful_at": "2026-12-22T06:14:23.009319+00:00",
+      "available_until": "2026-12-24T06:14:23.009319+00:00",
+      "catalog_sha256": "bc695a825bdacb36cbc937d53b9a6581455de0ab428bb9c7e7cb4c6b18ee6fac"
     },
     {
       "country": "de",
       "store": "penny",
-      "available": false,
-      "reason_codes": [
-        "product_count_below_minimum",
-        "stale_scrape_rows"
-      ],
-      "products": 0,
-      "last_successful_at": "2026-08-19T11:33:39+00:00",
-      "available_until": null,
-      "catalog_sha256": "c495c01a277805b4d8df3cc589fe0e8b1e79ad267cd3e48fc6170f46b7f7a509"
+      "available": true,
+      "reason_codes": [],
+      "products": 138,
+      "last_successful_at": "2026-12-22T06:15:06.702911+00:00",
+      "available_until": "2026-12-24T06:15:06.702911+00:00",
+      "catalog_sha256": "027077cd6a4c2a3619a4c059d00a2e1e7d51f63e2036b9ac9343bf08bd271dda"
     }
   ]
 }
