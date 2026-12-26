@@ -18,7 +18,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/top-angebote/kerrygold-butter",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|butter-kerrygold|250g"
@@ -42,7 +42,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/top-angebote/kerrygold-extra",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|extra-kerrygold|250g"
@@ -66,7 +66,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/top-angebote/berida-lachsfilet",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|berida-lachsfilet|300g"
@@ -90,7 +90,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/top-angebote/cherry-romatomaten",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Fruits & Vegetables",
     "barcode": null,
     "identityKey": "tok:unknown|cherry-romatomaten|250g"
@@ -114,7 +114,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/top-angebote/langnese-cremissimo",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cremissimo-langnese|1300ml"
@@ -138,7 +138,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/kiwi-gold",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|gold-kiwi|3x1count"
@@ -162,7 +162,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/clementinen-mit-blatt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|blatt-clementinen-mit|750g"
@@ -186,7 +186,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/rose-orangen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|orangen-ros|1000g"
@@ -210,7 +210,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/zitronen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|zitronen|750g"
@@ -234,7 +234,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/best-moments-rotschalige-kartoffeln",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Fruits & Vegetables",
     "barcode": null,
     "identityKey": "tok:unknown|best-kartoffeln-moments-rotschalige|1000g"
@@ -258,7 +258,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/deutsche-moehren",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|deutsche-hren|2000g"
@@ -282,7 +282,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/romana-salatherzen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|romana-salatherzen|2x1count"
@@ -306,7 +306,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/simply-sunny-cashewkerne",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cashewkerne-simply-sunny|500g"
@@ -330,7 +330,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/obst-und-gemuese/simply-sunny-premium-nuss-mix",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Snacks",
     "barcode": null,
     "identityKey": "tok:unknown|mix-nuss-premium-simply-sunny|500g"
@@ -354,7 +354,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/becel-margarine",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|becel-margarine|225g"
@@ -378,7 +378,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/lindenhof-xxl-gouda",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|gouda-lindenhof-xxl|1000g"
@@ -402,7 +402,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/geramont-weichkaese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|ramont-se-weichk|200g"
@@ -426,7 +426,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/geramont-kaesescheiben",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|ramont-sescheiben|150g"
@@ -450,7 +450,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/milkana-schmelzkaese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|milkana-schmelzk-se|190g"
@@ -474,7 +474,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/milram-gewuerzquark",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|gew-milram-rzquark|185g"
@@ -498,7 +498,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/milkana-tolle-rolle",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|milkana-rolle-tolle|100g"
@@ -522,7 +522,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/ehrmann-grand-dessert",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|dessert-ehrmann-grand|190g"
@@ -546,7 +546,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/milram-buttermilch-quark-high-protein",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|buttermilch-high-milram-protein-quark|250g"
@@ -570,7 +570,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/san-fabio-mascarpone",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|fabio-mascarpone-san|500g"
@@ -594,7 +594,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/baerenmarke-frische-schlagsahne",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|frische-renmarke-schlagsahne|500g"
@@ -618,7 +618,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/rama-culinesse",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|culinesse-rama|700ml"
@@ -642,7 +642,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/berida-xxl-raeucherlachs",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|berida-ucherlachs-xxl|220g"
@@ -666,7 +666,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/cookie-bros-keksteig-zum-naschen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Snacks",
     "barcode": null,
     "identityKey": "tok:unknown|bros-cookie-keksteig-naschen-zum|150g"
@@ -690,7 +690,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/lindenhof-mozzarella-sticks",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|lindenhof-mozzarella-sticks|300g"
@@ -714,7 +714,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/coppenrath--wiese-unsere-goldstuecke",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cke-coppenrath-goldst-unsere-wiese|450g"
@@ -738,7 +738,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/dr-oetker-la-mia-grande",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|dr-grande-la-mia-oetker|380g"
@@ -762,7 +762,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/dr-oetker-la-mia-familia1",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|dr-familia-la-mia-oetker|480g"
@@ -786,7 +786,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/vossko-koettbullar-xxl",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|ttbullar-vossko-xxl|840g"
@@ -810,7 +810,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/sprehe-haehnchen-schenkel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|hnchen-schenkel-sprehe|1000g"
@@ -834,7 +834,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/coppenrath--wiese-bunte-sahne-platte",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|bunte-coppenrath-platte-sahne-wiese|800g"
@@ -858,7 +858,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/coppenrath--wiese-festtagstorte",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|coppenrath-festtagstorte-wiese|780g"
@@ -882,7 +882,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/kuehlregal/snacc-fruit-creation",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Fruits & Vegetables",
     "barcode": null,
     "identityKey": "tok:unknown|creation-fruit-snacc|90g"
@@ -906,7 +906,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-wuerziger-ziegenkaese-im-speckmantel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|best-im-moments-rziger-se-speckmantel-ziegenk|150g"
@@ -930,7 +930,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-rindercarpaccio",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-moments-rindercarpaccio|120g"
@@ -954,7 +954,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-vitello-tonnato",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-moments-tonnato-vitello|150g"
@@ -978,7 +978,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-lachscarpaccio",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|best-carpaccio-lachs-moments|124.5g"
@@ -1002,7 +1002,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-antipasto-misto",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|antipasto-best-misto-moments|120g"
@@ -1026,7 +1026,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-raclettespeck",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-moments-raclettespeck|120g"
@@ -1050,7 +1050,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-raclette-kaese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|best-moments-raclette-se|600g"
@@ -1074,7 +1074,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-flammlachs",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-flammlachs-moments|125g"
@@ -1098,7 +1098,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-gourmetschinken",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-gourmetschinken-moments|100g"
@@ -1122,7 +1122,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-franzoesischer-camembert",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-camembert-franz-moments-sischer|250g"
@@ -1146,7 +1146,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/best-moments/best-moments-mousse-au-chocolat-oder-eierlikoer-mousse",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|au-best-chocolat-eierlik-moments-mousse-oder|350g"
@@ -1170,7 +1170,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-frischkaese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|bio-frischk-naturgut-se|175g"
@@ -1194,7 +1194,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-joghurt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|bio-joghurt-naturgut|400g"
@@ -1218,7 +1218,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-passierte-tomaten",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Fruits & Vegetables",
     "barcode": null,
     "identityKey": "tok:unknown|bio-naturgut-passierte-tomaten|500g"
@@ -1242,7 +1242,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-schweizer-edel-bitter-schokolade",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Snacks",
     "barcode": null,
     "identityKey": "tok:unknown|bio-bitter-edel-naturgut-schokolade-schweizer|100g"
@@ -1266,7 +1266,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-edel-vollmilch-schokolade",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Snacks",
     "barcode": null,
     "identityKey": "tok:unknown|bio-edel-naturgut-schokolade-vollmilch|100g"
@@ -1290,7 +1290,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-deutscher-bluetenhonig",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bio-bl-deutscher-naturgut-tenhonig|250g"
@@ -1314,7 +1314,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-hirtenkaese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|bio-hirtenk-naturgut-se|200g"
@@ -1338,7 +1338,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-apfelrotkohl",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|apfelrotkohl-bio-naturgut|750g"
@@ -1362,7 +1362,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-buttergemuese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|bio-buttergem-naturgut-se|300g"
@@ -1386,7 +1386,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-gemuesepfanne",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bio-gem-naturgut-pfanne-se|600g"
@@ -1410,7 +1410,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-spaghetti",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|bio-naturgut-spaghetti|500g"
@@ -1434,7 +1434,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-bruehe",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bio-br-he-naturgut|140g"
@@ -1458,7 +1458,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/naturgut/naturgut-bio-sonnenmais",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bio-naturgut-sonnenmais|330g"
@@ -1482,7 +1482,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/ferrero-riesen-ue-ei",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|ei-ferrero-riesen|220g"
@@ -1506,7 +1506,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/baileys-irish-cream-cakes",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|baileys-cakes-cream-irish|195g"
@@ -1530,7 +1530,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/maoam-kracher",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|kracher-maoam|200g"
@@ -1554,7 +1554,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/haribo-fruchtgummi",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:haribo|fruchtgummi|875g"
@@ -1578,7 +1578,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/balconi-choco-dessert",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|balconi-choco-dessert|400g"
@@ -1602,7 +1602,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/balconi-tiramisu",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|balconi-tiramis|400g"
@@ -1626,7 +1626,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/ruggeri-mini-croissant",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Bakery",
     "barcode": null,
     "identityKey": "tok:unknown|croissant-mini-ruggeri|200g"
@@ -1650,7 +1650,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/loacker-maxi-napolitaner",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|loacker-maxi-napolitaner|167.5g"
@@ -1674,7 +1674,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/odenwaelder-edelmarzipanfigur",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|edelmarzipanfigur-lder-odenw|50g"
@@ -1698,7 +1698,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/guenthart-gluecksschwein",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cksschwein-gl-nthart|24g"
@@ -1722,7 +1722,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/guenthart-glueckspralinentaler",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|ckspralinentaler-gl-nthart|24g"
@@ -1746,7 +1746,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/tuc-cracker",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|cracker-tuc|100g"
@@ -1770,7 +1770,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/lorenz-nicnacs-xl",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|lorenz-nicnac-xl|170g"
@@ -1794,7 +1794,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/ueltje-kessel-nuesse",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|kessel-ltje-sse|150g"
@@ -1818,7 +1818,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/ueltje-erdnuesse",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|erdn-ltje-sse|180g"
@@ -1842,7 +1842,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/lorenz-saltletts",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|lorenz-saltletts|150g"
@@ -1866,7 +1866,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/funny-frisch-spezialitaet",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|frisch-funny-spezialit|90g"
@@ -1890,7 +1890,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/lorenz-monster-munch",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|lorenz-monster-munch|160g"
@@ -1914,7 +1914,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/suessigkeiten-und-snacks/lorenz-pommels",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|lorenz-pommels|160g"
@@ -1938,7 +1938,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/muehlenhof-frische-haehnchen-innenbrustfilets",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|frische-hlenhof-hnchen-innenbrustfilets|800g"
@@ -1962,7 +1962,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/muehlenhof-frische-haehnchen-schenkel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|frische-hlenhof-hnchen-schenkel|2000g"
@@ -1986,7 +1986,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/grillparty-frische-haehnchen-minutenschnitzel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|frische-grillparty-hnchen-minutenschnitzel|400g"
@@ -2010,7 +2010,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/best-moments-frisches-kalbsgeschnetzeltes",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|best-frisches-kalbsgeschnetzeltes-moments|400g"
@@ -2034,7 +2034,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/muehlenhof-xxl-delikatess-wiener-wuerstchen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|delikatess-hlenhof-rstchen-wiener-xxl|1000g"
@@ -2058,7 +2058,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/muehlenhof-xxl-delikatess-schinkenfleischwurst",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|delikatess-hlenhof-schinkenfleischwurst-xxl|780g"
@@ -2082,7 +2082,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/wiesbauer-fruehstuecks-aufschnitt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|aufschnitt-cks-fr-hst-wiesbauer|150g"
@@ -2106,7 +2106,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/stockmeyer-aufschnitt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|aufschnitt-stockmeyer|100g"
@@ -2130,7 +2130,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/abraham-wuerfelschinken",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|abraham-rfelschinken|100g"
@@ -2154,7 +2154,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/eifeler-fleischgericht",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|eifeler-fleischgericht|500g"
@@ -2178,7 +2178,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/fleisch-und-wurst/bifi-original",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bifi-original|100g"
@@ -2202,7 +2202,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/barilla-pasta-collezione",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:barilla|collezione-pasta|500g"
@@ -2226,7 +2226,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/3-glocken-genuss-pur-teigware",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|genuss-glocken-pur-teigware|1000g"
@@ -2250,7 +2250,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/hengstenberg-mildessa-mildes-sauerkraut",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|hengstenberg-mildes-mildessa-sauerkraut|400g"
@@ -2274,7 +2274,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/hengstenberg-mildessa-geniesser-rotkohl",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|er-genie-hengstenberg-mildessa-rotkohl|400g"
@@ -2298,7 +2298,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/hengstenberg-knax-die-riesen",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|die-hengstenberg-knax-riesen|1550g"
@@ -2322,7 +2322,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/maggi-fix--frisch",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:maggi|fix-frisch|46g"
@@ -2346,7 +2346,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/knorr-huehner-bruehe",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:knorr|br-he-hner|13200ml"
@@ -2370,7 +2370,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/knorr-bruehe-mit-rind",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:knorr|br-he-mit-rind|16500ml"
@@ -2394,7 +2394,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/heinz-snack-sauce",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Snacks",
     "barcode": null,
     "identityKey": "tok:heinz|sauce-snack|400ml"
@@ -2418,7 +2418,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/hela-gewuerzketchup",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|gew-hela-rzketchup|800ml"
@@ -2442,7 +2442,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/mazola-oel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|mazola|750ml"
@@ -2466,7 +2466,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/bertolli-olivenoel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bertolli-oliven|500ml"
@@ -2490,7 +2490,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/appel-zarte-filets-vom-hering",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Meat & Seafood",
     "barcode": null,
     "identityKey": "tok:unknown|appel-filets-hering-vom-zarte|200g"
@@ -2514,7 +2514,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/baeckerkroenung-buttercroissant",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Dairy & Eggs",
     "barcode": null,
     "identityKey": "tok:unknown|buttercroissant-ckerkr-nung|3x1count"
@@ -2538,7 +2538,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/dr-oetker-vitalis-muesli-klassisch-schoko",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|dr-klassisch-oetker-schoko-sli-vitalis|1125g"
@@ -2562,7 +2562,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/dr-oetker-vitalis-muesli-klassisch-knusper",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Pantry",
     "barcode": null,
     "identityKey": "tok:unknown|dr-klassisch-knusper-oetker-sli-vitalis|1500g"
@@ -2586,7 +2586,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/nestle-cerealien",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cerealien-nestl|1050g"
@@ -2610,7 +2610,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/schwartau-extra-maxi-konfiture",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|extra-konfitu-maxi-re-schwartau|600g"
@@ -2634,7 +2634,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/schwartau-samt-maxi-fruchtaufstrich",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|fruchtaufstrich-maxi-samt-schwartau|465g"
@@ -2658,7 +2658,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/chivers-konfituere",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|chivers-konfit-re|320g"
@@ -2682,7 +2682,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/messmer-laendertee",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|me-mer-ndertee|45g"
@@ -2706,7 +2706,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/senseo-kaffeepads",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|kaffeepads-senseo|111g"
@@ -2730,7 +2730,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/krueger-family-cappuccino",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|cappuccino-family-ger-kr|500g"
@@ -2754,7 +2754,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/weitere-angebote/dallmayr-classic-kaffee",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|classic-dallmayr-kaffee|500g"
@@ -2778,7 +2778,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/drogerie-und-haushalt/listerine-mundspuelung-duo",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|duo-listerine-lung-mund-sp|1100ml"
@@ -2802,7 +2802,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/drogerie-und-haushalt/bruno-banani-deospray",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|banani-bruno-deospray|150ml"
@@ -2826,7 +2826,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/drogerie-und-haushalt/bruno-banani-edt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|banani-bruno-edt|30ml"
@@ -2850,7 +2850,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/drogerie-und-haushalt/tesori-doriente-badekugel",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|badekugel-oriente-tesori|100g"
@@ -2874,7 +2874,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/drogerie-und-haushalt/wc-frisch-kraft-aktiv",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|aktiv-frisch-kraft-wc|250g"
@@ -2898,7 +2898,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/pepsi-oder-schwip-schwap",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:pepsi|oder-schwap-schwip|1750ml"
@@ -2922,7 +2922,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/rauch-happy-day",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|day-happy-rauch|1000ml"
@@ -2946,7 +2946,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/italien-doppio-passo-prosecco-doc",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|doc-doppio-italien-passo-prosecco|750ml"
@@ -2970,7 +2970,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/0-0-sauvignon-blanc-oder-rose",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|blanc-oder-rose-sauvignon|750ml"
@@ -2994,7 +2994,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/rotwild-rotwein",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|rotwein-rotwild|750ml"
@@ -3018,7 +3018,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/pfalz-maybach-wein",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|maybach-pfalz-wein|750ml"
@@ -3042,7 +3042,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/rheinhessen-nachtgold-auslese",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|auslese-nachtgold-rheinhessen|375ml"
@@ -3066,7 +3066,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/spanien-freixenet-mederano-vino-de-espana",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|espa-freixenet-medera-spanien-vino|750ml"
@@ -3090,7 +3090,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/spanien-freixenet-mia",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|freixenet-mia-spanien|750ml"
@@ -3114,7 +3114,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/italien-doppio-passo-primitivo-igt",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|doppio-igt-italien-passo-primitivo|750ml"
@@ -3138,7 +3138,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/italien-lugana-doc",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|doc-italien-lugana|750ml"
@@ -3162,7 +3162,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/plomari-ouzo",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|ouzo-plomari|700ml"
@@ -3186,7 +3186,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/lillet-blanc-weinaperitif",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|blanc-lillet-weinaperitif|750ml"
@@ -3210,7 +3210,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/martini-bianco-vermouth",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|bianco-martini-vermouth|1500ml"
@@ -3234,7 +3234,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/ballantines-blended-scotch-whisky",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|ballantine-blended-scotch-whisky|700ml"
@@ -3258,7 +3258,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/grey-goose-vodka",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|goose-grey-vodka|700ml"
@@ -3282,7 +3282,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/becks-xxl-pils",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Other",
     "barcode": null,
     "identityKey": "tok:unknown|beck-pils-xxl|568ml"
@@ -3306,7 +3306,7 @@
     "promoQuantity": null,
     "promoValidUntil": "2026-12-26T23:00:00.000Z",
     "productUrl": "https://www.penny.de/angebote/getraenke/desperados-bier",
-    "scrapedAt": "2026-12-25T05:21:38.854Z",
+    "scrapedAt": "2026-12-26T05:14:40.730Z",
     "category": "Beverages",
     "barcode": null,
     "identityKey": "tok:unknown|bier-desperados|500ml"
