@@ -6,20 +6,20 @@
       "store": "tesco",
       "available": true,
       "reason_codes": [],
-      "products": 2047,
-      "last_successful_at": "2026-12-27T04:49:04.617241+00:00",
-      "available_until": "2027-01-03T04:49:04.617241+00:00",
-      "catalog_sha256": "367371690c8c62349e2fa5fadae3fffb4710c77a1642655816588b05a5b1a0c8"
+      "products": 2049,
+      "last_successful_at": "2026-12-28T05:13:52.312745+00:00",
+      "available_until": "2027-01-04T05:13:52.312745+00:00",
+      "catalog_sha256": "8dc950beda939735eb70b848feffddc283708db7d681abd661d00153ed405dfd"
     },
     {
       "country": "uk",
       "store": "sainsburys",
       "available": true,
       "reason_codes": [],
-      "products": 2297,
-      "last_successful_at": "2026-12-27T04:50:25.114363+00:00",
-      "available_until": "2027-01-03T04:50:25.114363+00:00",
-      "catalog_sha256": "d282786b1cd9a703b2cc31b0f6b39537f970105898ebaf2d1c07de59a3bc181a"
+      "products": 2280,
+      "last_successful_at": "2026-12-28T05:14:50.505248+00:00",
+      "available_until": "2027-01-04T05:14:50.505248+00:00",
+      "catalog_sha256": "cf4d4d9fa6e92f465913eb2740cc6cffb43e8bae638c5d73d758165769f4e899"
     },
     {
       "country": "uk",
@@ -38,10 +38,10 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1494,
-      "last_successful_at": "2026-12-27T04:53:33.023075+00:00",
-      "available_until": "2026-12-29T04:53:33.023075+00:00",
-      "catalog_sha256": "2628a78ba29507c892cf837dca8430013b6b8806013a731c6fb7b6a652ae04a6"
+      "products": 1489,
+      "last_successful_at": "2026-12-28T05:17:39.338832+00:00",
+      "available_until": "2026-12-30T05:17:39.338832+00:00",
+      "catalog_sha256": "51a57f91771001592c35907bc9893a1aa9039d9747c0d12d16df91dc8baa0dbf"
     },
     {
       "country": "uk",
@@ -49,9 +49,9 @@
       "available": true,
       "reason_codes": [],
       "products": 1420,
-      "last_successful_at": "2026-12-27T04:53:51.306583+00:00",
-      "available_until": "2026-12-29T04:53:51.306583+00:00",
-      "catalog_sha256": "1bc4d4f6b3f1fce7281005f746bfb16f16a75a578def127072729d3538a279b6"
+      "last_successful_at": "2026-12-28T05:19:07.891054+00:00",
+      "available_until": "2026-12-30T05:19:07.891054+00:00",
+      "catalog_sha256": "e905daeb7ce15f5bbc6b996e3e42e6a04b82caf20d510d1310aaa9c7506b3c63"
     },
     {
       "country": "uk",
@@ -59,9 +59,9 @@
       "available": true,
       "reason_codes": [],
       "products": 307,
-      "last_successful_at": "2026-12-27T04:56:53.615454+00:00",
-      "available_until": "2026-12-29T04:56:53.615454+00:00",
-      "catalog_sha256": "2de0e0f84a7353fcb86c3a732dc94d5e33b34d667ab8234f605a3b8a2c93225f"
+      "last_successful_at": "2026-12-28T05:20:13.806932+00:00",
+      "available_until": "2026-12-30T05:20:13.806932+00:00",
+      "catalog_sha256": "79fe59058e6144a1a1cd9446109f837c69ca5e55cf15a86fa18c4ee3a245cf39"
     }
   ]
 }

@@ -31,10 +31,10 @@
       "store": "lidl-de",
       "available": true,
       "reason_codes": [],
-      "products": 400,
-      "last_successful_at": "2026-12-27T05:02:22.490611+00:00",
-      "available_until": "2026-12-29T05:02:22.490611+00:00",
-      "catalog_sha256": "a0723883e380fd7f9fdcf0d727f8b690def77e68b51829f4c9e2acc942868b9c"
+      "products": 401,
+      "last_successful_at": "2026-12-28T05:27:48.511819+00:00",
+      "available_until": "2026-12-30T05:27:48.511819+00:00",
+      "catalog_sha256": "b4f4010acbded71253c98a0f7648b331ccff78df50c6c59dc574152ff4533dae"
     },
     {
       "country": "de",
@@ -42,18 +42,20 @@
       "available": true,
       "reason_codes": [],
       "products": 1244,
-      "last_successful_at": "2026-12-27T05:03:37.650698+00:00",
-      "available_until": "2026-12-29T05:03:37.650698+00:00",
-      "catalog_sha256": "c9e1c6d0af68d768a30bc01f4bb458c4f77206e4ff5532e9a9a40969eb879a99"
+      "last_successful_at": "2026-12-28T05:28:29.769370+00:00",
+      "available_until": "2026-12-30T05:28:29.769370+00:00",
+      "catalog_sha256": "3f5f50f678caf170b335651d76b81cfaa2d20b1b20251e75dd4e06a768c1304b"
     },
     {
       "country": "de",
       "store": "penny",
-      "available": true,
-      "reason_codes": [],
-      "products": 138,
+      "available": false,
+      "reason_codes": [
+        "stale_scrape_rows"
+      ],
+      "products": 0,
       "last_successful_at": "2026-12-26T05:14:40.730713+00:00",
-      "available_until": "2026-12-28T05:14:40.730713+00:00",
+      "available_until": null,
       "catalog_sha256": "198a9566ab753e2d84433a64b642e4b531e346464756cf7fe09532520168459b"
     }
   ]
