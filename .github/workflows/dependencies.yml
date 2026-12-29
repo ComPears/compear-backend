@@ -1,0 +1,46 @@
+name: Guarded dependency updates
+on:
+  workflow_run:
+    workflows: ['Backend CI', 'CodeQL']
+    types: [completed]
+    branches: ['dependabot/**']
+  workflow_dispatch:
+    inputs:
+      pull_number:
+        type: string
+        description: Existing Dependabot PR number
+        required: true
+      apply:
+        type: boolean
+        description: Merge if eligible and enabled
+        default: false
+permissions: {}
+concurrency:
+  group: dependency-gate-${{ github.event.workflow_run.head_sha || inputs.pull_number }}
+  cancel-in-progress: false
+jobs:
+  gate:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      statuses: read
+    uses: ComPears/automation/.github/workflows/dependency-merge.yml@a6067fdc0bb00850abcdfd699825e62c327c3a0f
+    with:
+      policy_sha: a6067fdc0bb00850abcdfd699825e62c327c3a0f
+
+  release:
+    needs: gate
+    if: needs.gate.outputs.merged_sha != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch the verified main build after a repository-token merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ needs.gate.outputs.merged_sha }}
+        run: |
+          gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main -f expected_sha="$REVISION"
