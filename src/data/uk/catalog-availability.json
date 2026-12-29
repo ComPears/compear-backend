@@ -6,20 +6,20 @@
       "store": "tesco",
       "available": true,
       "reason_codes": [],
-      "products": 2049,
-      "last_successful_at": "2026-12-28T05:13:52.312745+00:00",
-      "available_until": "2027-01-04T05:13:52.312745+00:00",
-      "catalog_sha256": "8dc950beda939735eb70b848feffddc283708db7d681abd661d00153ed405dfd"
+      "products": 2057,
+      "last_successful_at": "2026-12-29T06:19:32.414104+00:00",
+      "available_until": "2027-01-05T06:19:32.414104+00:00",
+      "catalog_sha256": "ea39712c9e8505ed23500cfe5d08de39cce7cd3a05cd1cde235f69f0f069f7bf"
     },
     {
       "country": "uk",
       "store": "sainsburys",
       "available": true,
       "reason_codes": [],
-      "products": 2280,
-      "last_successful_at": "2026-12-28T05:14:50.505248+00:00",
-      "available_until": "2027-01-04T05:14:50.505248+00:00",
-      "catalog_sha256": "cf4d4d9fa6e92f465913eb2740cc6cffb43e8bae638c5d73d758165769f4e899"
+      "products": 2294,
+      "last_successful_at": "2026-12-29T06:19:41.274182+00:00",
+      "available_until": "2027-01-05T06:19:41.274182+00:00",
+      "catalog_sha256": "2b20152047f64efab2cbdbf4a5ede3e18d88707d233d92765677bfdd63282c12"
     },
     {
       "country": "uk",
@@ -38,20 +38,20 @@
       "store": "morrisons",
       "available": true,
       "reason_codes": [],
-      "products": 1489,
-      "last_successful_at": "2026-12-28T05:17:39.338832+00:00",
-      "available_until": "2026-12-30T05:17:39.338832+00:00",
-      "catalog_sha256": "51a57f91771001592c35907bc9893a1aa9039d9747c0d12d16df91dc8baa0dbf"
+      "products": 1471,
+      "last_successful_at": "2026-12-29T06:23:52.949103+00:00",
+      "available_until": "2026-12-31T06:23:52.949103+00:00",
+      "catalog_sha256": "415c80645747c5ef56bd0673a4c0f63758df44c1782a64cd5f973ce45f14bfb0"
     },
     {
       "country": "uk",
       "store": "aldi-uk",
       "available": true,
       "reason_codes": [],
-      "products": 1420,
-      "last_successful_at": "2026-12-28T05:19:07.891054+00:00",
-      "available_until": "2026-12-30T05:19:07.891054+00:00",
-      "catalog_sha256": "e905daeb7ce15f5bbc6b996e3e42e6a04b82caf20d510d1310aaa9c7506b3c63"
+      "products": 1418,
+      "last_successful_at": "2026-12-29T06:24:22.548319+00:00",
+      "available_until": "2026-12-31T06:24:22.548319+00:00",
+      "catalog_sha256": "45dd9a7501d6d2e081aceb5beadc9a176fec7e52db1250f9e9712fcfdf7dad4f"
     },
     {
       "country": "uk",
